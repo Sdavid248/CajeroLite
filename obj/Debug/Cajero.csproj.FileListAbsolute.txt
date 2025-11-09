@@ -1,0 +1,7 @@
+C:\Users\Home\source\repos\Cajero\obj\Debug\Cajero.csproj.AssemblyReference.cache
+C:\Users\Home\source\repos\Cajero\obj\Debug\Cajero.csproj.CoreCompileInputs.cache
+C:\Users\Home\source\repos\Cajero\bin\Debug\Cajero.exe.config
+C:\Users\Home\source\repos\Cajero\bin\Debug\Cajero.exe
+C:\Users\Home\source\repos\Cajero\bin\Debug\Cajero.pdb
+C:\Users\Home\source\repos\Cajero\obj\Debug\Cajero.exe
+C:\Users\Home\source\repos\Cajero\obj\Debug\Cajero.pdb
